@@ -1,0 +1,39 @@
+# Bundled GBDK SDK / distribution files
+/CODEBASE.md
+/ChangeLog
+/README
+/asmlnk_manual.txt
+/bin/
+/docs/
+/examples/
+/gbdk-2020/
+/gbdk_manual.pdf
+/include/
+/lib/
+/libexec/
+/licenses/
+/sdccman.pdf
+
+# Local environment
+/.venv/
+/.claude/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Build outputs
+/src/*.o
+/src/*.lst
+/src/*.map
+/src/*.gb
+/src/*.ihx
+/src/*.sym
+/src/*.cdb
+/src/*.adb
+/src/*.asm
+/src/*.noi
+/src/*.rst
+
+notes.md
+task_plan.md
