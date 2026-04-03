@@ -27,6 +27,7 @@ __pycache__/
 /src/*.lst
 /src/*.map
 /src/*.gb
+/src/*.gb.ram
 /src/*.ihx
 /src/*.sym
 /src/*.cdb
@@ -34,6 +35,8 @@ __pycache__/
 /src/*.asm
 /src/*.noi
 /src/*.rst
+/artifacts/
+/src/artifacts/
 
 notes.md
 task_plan.md

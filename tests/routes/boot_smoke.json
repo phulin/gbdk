@@ -1,0 +1,10 @@
+{
+  "steps": [
+    {
+      "name": "boot",
+      "ticks": 180,
+      "screenshot": "artifacts/smoke/boot.png",
+      "save_state": "artifacts/smoke/boot.state"
+    }
+  ]
+}
